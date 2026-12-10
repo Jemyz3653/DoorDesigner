@@ -1,3 +1,11 @@
+## Minecraft 26.4 — 1.0.1+26.4
+
+Updates the Fabric toolchain and compatibility target for Minecraft 26.4.
+
+Requires Java 25, Fabric Loader 0.20.1+, and Fabric API 0.169.3+26.4 for Minecraft 26.4.
+
+[Download the 26.4 JAR](releases/doordesigner-1.0.1+26.4.jar?raw=true).
+
 # Door Designer 1.0.0
 
 Choose door cutouts independently from wood and paint color.
